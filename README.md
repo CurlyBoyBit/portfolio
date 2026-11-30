@@ -22,13 +22,17 @@ Pieza audiovisual publicitaria relacionada con DOT. Comparte escenas y contexto 
 [Ver pieza de campaña](primer-paso.mp4)
 
 ### Exploraciones visuales con IA
-Serie de siete imágenes realizadas con **Higgsfield y Claude**, que reúne moda Y2K, retrato editorial, color, producto y composiciones surrealistas.
+Selección de cinco videos realizados con **Higgsfield y Claude**, que reúne moda Y2K, producto, moda editorial, color y composiciones surrealistas.
 
-![Collage de moda Y2K](ia-estetica-y2k.jpg)
+- [Estética Y2K](ia-estetica-y2k.mp4) · 15 s
+- [Universo de producto](ia-universo-producto.mp4) · 20 s
+- [Moda editorial](ia-moda-editorial.mp4) · 12 s
+- [Color y composición](ia-color-composicion.mp4) · 11 s
+- [Imaginario cósmico](ia-imaginario-cosmico.mp4) · 17 s
 
-[Ver la galería en el portafolio](https://curlyboybit.github.io/portfolio/#exploraciones-ia)
+[Ver los videos en el portafolio](https://curlyboybit.github.io/portfolio/#exploraciones-ia)
 
-Cada imagen incluye una descripción y acceso al archivo original desde la galería.
+Cada pieza incluye portada y reproductor con controles de sonido y pantalla completa. Los archivos MP4 conservan el audio; se cargan al iniciar la reproducción para aligerar la visita.
 
 ### Medlines
 Nueva marca en desarrollo en la que estoy trabajando. Caso de estudio en preparación.
@@ -53,6 +57,6 @@ Propuestas de convenios estratégicos, análisis de oportunidades comerciales y 
 
 ## Ver el portafolio
 
-El archivo [index.html](index.html) presenta los videos y la galería de imágenes con sus fichas de proyecto. El sitio está preparado para GitHub Pages.
+El archivo [index.html](index.html) presenta los videos con sus fichas de proyecto. El sitio está preparado para GitHub Pages.
 
 Los medios son muestras de portafolio. Los créditos de cada obra corresponden a sus respectivos participantes.
