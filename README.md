@@ -34,8 +34,10 @@ Selección de cinco videos realizados con **Higgsfield y Claude**, que reúne mo
 
 Cada pieza incluye portada y reproductor con controles de sonido y pantalla completa. Los archivos MP4 conservan el audio; se cargan al iniciar la reproducción para aligerar la visita.
 
-### Medlines
-Nueva marca en desarrollo en la que estoy trabajando. Caso de estudio en preparación.
+### Medlines · Cristal vivo
+Exploración de identidad visual para una marca de salud. La ruta Cristal vivo transforma la firma en una “m” translúcida acompañada por tres dots de color y un sistema con variantes planas, aplicaciones conceptuales y motion.
+
+[Ver el caso de Medlines en el portafolio](https://curlyboybit.github.io/portfolio/#medlines) · [Abrir el manual de marca](https://curlyboybit.github.io/portfolio/medlines/Presentacion-Medlines-Cristal-Vivo.html)
 
 ## Experiencia
 
